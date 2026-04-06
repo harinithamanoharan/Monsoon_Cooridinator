@@ -1,0 +1,3 @@
+@echo off
+echo Starting MonsoonFlow Coordinator Development Server...
+npm run dev
